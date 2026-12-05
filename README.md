@@ -15,15 +15,17 @@
 
 ## 필요한 것
 
-- Windows, Football Manager 27 (PC판). Mac과 콘솔판은 지원하지 않습니다.
+- Windows, Football Manager 27 PC판: Steam판 또는 Xbox 앱(PC 게임패스)판. Mac과 콘솔·클라우드판은 지원하지 않습니다.
 - BepInEx 6 IL2CPP (be.793에서 확인). 이미 다른 BepInEx 모드를 쓰고 있다면 따로 설치할 필요가 없습니다.
 
 ## 설치
 
 1. 게임을 끕니다.
-2. ZIP 안의 `BepInEx` 폴더를 FM27 설치 폴더(`fm.exe`가 있는 곳)에 그대로 덮어 넣습니다.
-   설치 뒤 `Football Manager 27\BepInEx\plugins\FM27TransferAlert\FM27TransferAlert.dll`이 있으면 됩니다.
-3. 게임을 켜고 세이브를 불러옵니다.
+2. ZIP을 **모두 압축 풀기**로 풉니다.
+3. 풀린 폴더의 `Install_FM27.cmd`를 두 번 누릅니다. Steam판과 PC 게임패스(Xbox 앱)판 게임 폴더를 알아서 찾아 넣습니다(1.0.11부터). 둘 다 있으면 번호로 고르고, 못 찾으면 폴더를 물어봅니다.
+4. 게임을 켜고 세이브를 불러옵니다.
+
+직접 넣어도 됩니다: ZIP 안의 `BepInEx` 폴더를 `fm.exe`가 있는 폴더에 그대로 덮어 넣습니다. 게임패스판은 보통 `C:\XboxGames\Football Manager 27\Content`입니다. 설치 뒤 `fm.exe` 옆에 `BepInEx\plugins\FM27TransferAlert\FM27TransferAlert.dll`이 있으면 됩니다.
 
 **자동 업데이트**: 게임을 켜고 30초쯤 뒤 새 버전을 확인해 받아 두고, 다음 실행 때 적용합니다. 받은 파일은 정식 파일이 맞는지 검사한 뒤에만 쓰고, 사용자 정보는 보내지 않습니다. 업데이트 뒤 세이브를 불러오면 바뀐 점이 카드로 한 번 뜹니다. 끄려면 설정 탭의 [자동 업데이트]를 끄세요.
 
