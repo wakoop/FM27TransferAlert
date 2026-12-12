@@ -1,0 +1,81 @@
+name: 버그 제보 / Bug report
+description: 알림, 선수 카드, 필터, 창, 설치 문제를 제보합니다. / Report a problem with alerts, the player card, filters, the window or installation.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        창의 [설정] → [진단 저장]을 누르면 `(게임 폴더)\BepInEx\TransferAlert\diagnostics.txt`가 저장됩니다. 이 파일과 `BepInEx\LogOutput.log`를 함께 올려 주세요.
+        GitHub는 첨부하는 순간 공개로 올라갑니다. 두 파일에는 세이브 이름과 폴더 경로가 들어 있을 수 있으니 먼저 확인해 주세요.
+
+        In the window, [Settings] → [Save diagnostics] writes `(game folder)\BepInEx\TransferAlert\diagnostics.txt`. Please attach it together with `BepInEx\LogOutput.log`.
+        Attachments on GitHub are public. Both files can contain your save name and folder paths, so check them first.
+  - type: input
+    id: mod-version
+    attributes:
+      label: 모드 버전 / Mod version
+      description: "예: v1.0.14 ([설정] 탭의 '버전 · 바뀐 점' 줄) / e.g. v1.0.14 (the 'Version · notes' row on the Settings tab)"
+    validations:
+      required: true
+  - type: dropdown
+    id: store
+    attributes:
+      label: 게임 판 / Game edition
+      options:
+        - Steam
+        - PC 게임패스(Xbox 앱) / PC Game Pass (Xbox app)
+        - 기타 / Other
+    validations:
+      required: true
+  - type: input
+    id: game-version
+    attributes:
+      label: FM27 버전 / FM27 version
+      description: 게임 메인 메뉴나 설정에 표시되는 버전 / Shown on the game's main menu or in its settings
+    validations:
+      required: true
+  - type: textarea
+    id: other-mods
+    attributes:
+      label: 함께 쓰는 모드와 스킨 / Other mods and skin
+      description: (게임 폴더)\BepInEx\plugins 폴더 안의 폴더 목록과 쓰는 스킨 / The folders inside (game folder)\BepInEx\plugins, and your skin
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 어디에서 생긴 문제인가요? / Where is the problem?
+      options:
+        - 창이 안 열림(F8) / Window does not open (F8)
+        - 알림이 안 뜨거나 선수가 빠짐 / Alerts or players are missing
+        - 몸값·명단 정보가 틀림 / Wrong value or list information
+        - 선수 카드·능력치 표 / Player card or attribute table
+        - 선수 필터 / Player filter
+        - 화면 깨짐·클릭 안 됨 / Display or click problems
+        - 설치·업데이트 / Installation or update
+        - 게임이 느려지거나 꺼짐 / Lag or crash
+        - 기타 / Other
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 생긴 일과 기대한 동작 / What happened and what you expected
+      description: 게임 안 날짜와 선수 이름을 같이 적어 주시면 찾기 쉽습니다. / The in-game date and player names help a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 재현 순서 / Steps to reproduce
+      description: 문제가 생기기까지 한 조작을 순서대로 적어 주세요. / What you did, step by step, until the problem appeared.
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: 스크린샷, diagnostics.txt, LogOutput.log / Screenshots, diagnostics.txt, LogOutput.log
+      description: 이 칸에 끌어다 놓아 주세요. / Drag them into this box.
+    validations:
+      required: false
